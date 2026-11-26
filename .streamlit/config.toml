@@ -1,0 +1,53 @@
+[theme]
+base = "light"
+primaryColor = "#147D78"
+backgroundColor = "#FAF6EE"
+secondaryBackgroundColor = "#EFE9DD"
+textColor = "#163A3B"
+linkColor = "#0D4145"
+borderColor = "#D8E1DB"
+codeBackgroundColor = "#EFE9DD"
+codeTextColor = "#163A3B"
+greenColor = "#147D78"
+yellowColor = "#D6A04C"
+orangeColor = "#D9825B"
+redColor = "#C95E4B"
+blueColor = "#5178A0"
+violetColor = "#8272A6"
+grayColor = "#53646A"
+
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'Source Serif 4':https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["2.1rem", "1.45rem", "1.15rem", "1rem", "0.9rem", "0.8rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+linkUnderline = false
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+chartCategoricalColors = ["#147D78", "#D6A04C", "#5178A0", "#C95E4B", "#78A8A0", "#8272A6", "#53646A"]
+chartSequentialColors = ["#F3F8F7", "#DFEEEC", "#C4E2DD", "#A3D3CC", "#7EC2B8", "#57AEA2", "#35988D", "#147D78", "#105F5E", "#0D4145"]
+dataframeBorderColor = "#D8E1DB"
+dataframeHeaderBackgroundColor = "#0D4145"
+dataframeHeaderTextColor = "#FAF6EE"
+
+[theme.sidebar]
+backgroundColor = "#0D4145"
+secondaryBackgroundColor = "#145358"
+textColor = "#F4F8F7"
+linkColor = "#A8DCD6"
+borderColor = "#1F6469"
+primaryColor = "#1B948D"
+codeBackgroundColor = "#145358"
+codeTextColor = "#E6F3F2"
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
